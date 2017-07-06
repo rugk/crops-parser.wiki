@@ -14,4 +14,4 @@ Requirements for inclusion:
 
 This can be simplified into two criterias:
 * [ ] is perennial/always grown in monoculture
-* [ ] is grown on orchards/satellite images can be confused with orchards OR is grown in fruit gardens
+* [ ] is grown on orchards/fruit gardens/satellite images can be confused with orchards
