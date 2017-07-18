@@ -1,4 +1,4 @@
-For StreetComplete we have some inclusion conditions on crops, I'd, like to describe in pseudo-code here:
+For StreetComplete we have some inclusion conditions on crops. I'd like to describe in pseudo-code here:
 
 Requirements for inclusion:
 ```
