@@ -12,6 +12,6 @@ Requirements for inclusion:
 )
 ```
 
-This can be simplified into two criterias:
+This can be simplified into two criterias (you can use this as a simple checklist in your issue):
 * [ ] is perennial/always grown in monoculture
 * [ ] is grown on orchards/fruit gardens/satellite images can be confused with orchards
